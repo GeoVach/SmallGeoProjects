@@ -4,7 +4,7 @@ A collection of lightweight, standalone desktop applications and utilities built
 
 ## Included Applications
 
-### 🎮 GeoLauncherc
+### 🎮 GeoLauncher
 A clean and simple desktop **game launcher** designed to organize, manage, and launch your games from a single interface.
 
 ### ⏱️ GeoTimer
