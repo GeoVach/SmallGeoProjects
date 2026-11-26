@@ -1,6 +1,6 @@
 # SmallGeoProjects
 
-A collection of small geospatial, GIS, and mapping desktop applications built with Python. 
+A small collection of geospatial, GIS, and mapping desktop applications built with Python. 
 
 ## About the Projects
 This repository hosts standalone Python tools and utilities designed to simplify common geospatial tasks, coordinate conversions, spatial data processing, and mapping workflows.
