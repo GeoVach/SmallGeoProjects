@@ -1,17 +1,20 @@
 # SmallGeoProjects
 
-A small collection of geospatial, GIS, and mapping desktop applications built with Python. 
+A collection of lightweight, standalone desktop applications and utilities built with Python by **GeoVach**.
 
-## About the Projects
-This repository hosts standalone Python tools and utilities designed to simplify common geospatial tasks, coordinate conversions, spatial data processing, and mapping workflows.
+## Included Applications
 
-## Download & Releases
-You can download the ready-to-use executable applications directly from the **[Releases](https://github.com)** section on the right side of this page.
+### 🎮 GeoLauncher
+A clean and simple desktop **game launcher** designed to organize, manage, and launch your games from a single interface.
 
-## Technologies Used
+### ⏱️ GeoTimer
+A practical desktop utility featuring both a **stopwatch** and a **countdown timer** for tracking time and managing tasks.
+
+## Download & Installation
+No Python installation is required to run these tools. You can download the ready-to-use executable files directly from the **[Releases](https://github.com)** section on the right side of this page.
+
+## Built With
 * **Python**
-* **GIS & Geospatial Libraries**
-* **Desktop GUI**
 
 ## Author
-Created by [geovach](https://github.com).
+Created by **[GeoVach](https://github.com)** — *More tools and updates coming in the future!*
