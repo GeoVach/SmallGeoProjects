@@ -17,4 +17,4 @@ No Python installation is required to run these tools. You can download the read
 * **Python**
 
 ## Author
-Created by **[GeoVach](https://github.com)** — *More tools and updates coming in the future!*
+Created by **[GeoVach](https://github.com/GeoVach)** — *More tools and updates coming in the future!*
